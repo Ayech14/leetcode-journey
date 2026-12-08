@@ -29,7 +29,7 @@ A personal journey through **Data Structures, Algorithms, Python, and technical 
 ### Core Data Structures
 
 - [x] Binary Search
-- [ ] Linked Lists
+- [x] Linked Lists
 - [ ] Trees
 - [ ] Heap / Priority Queue
 
@@ -49,8 +49,8 @@ A personal journey through **Data Structures, Algorithms, Python, and technical 
 |:---:|:---:|
 | 🟢 Easy | **11** |
 | 🟡 Medium | **27** |
-| 🔴 Hard | **6** |
-| 🏆 **Total** | **44** |
+| 🔴 Hard | **7** |
+| 🏆 **Total** | **45** |
 <!-- PROGRESS:END -->
 ---
 
