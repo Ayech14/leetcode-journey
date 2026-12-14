@@ -47,10 +47,10 @@ A personal journey through **Data Structures, Algorithms, Python, and technical 
 <!-- PROGRESS:START -->
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **16** |
+| 🟢 Easy | **17** |
 | 🟡 Medium | **27** |
 | 🔴 Hard | **7** |
-| 🏆 **Total** | **50** |
+| 🏆 **Total** | **51** |
 <!-- PROGRESS:END -->
 ---
 
