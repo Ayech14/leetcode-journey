@@ -31,7 +31,7 @@ A personal journey through **Data Structures, Algorithms, Python, and technical 
 - [x] Binary Search
 - [x] Linked Lists
 - [x] Trees
-- [ ] Heap / Priority Queue
+- [x] Heap / Priority Queue
 
 ### Advanced Problem Solving
 
@@ -49,8 +49,8 @@ A personal journey through **Data Structures, Algorithms, Python, and technical 
 |:---:|:---:|
 | 🟢 Easy | **19** |
 | 🟡 Medium | **38** |
-| 🔴 Hard | **9** |
-| 🏆 **Total** | **66** |
+| 🔴 Hard | **10** |
+| 🏆 **Total** | **67** |
 <!-- PROGRESS:END -->
 ---
 
