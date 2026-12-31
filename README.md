@@ -48,9 +48,9 @@ A personal journey through **Data Structures, Algorithms, Python, and technical 
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **19** |
-| 🟡 Medium | **38** |
+| 🟡 Medium | **39** |
 | 🔴 Hard | **10** |
-| 🏆 **Total** | **67** |
+| 🏆 **Total** | **68** |
 <!-- PROGRESS:END -->
 ---
 
